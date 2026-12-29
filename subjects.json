@@ -4,7 +4,7 @@
     "name": "Adult Nursing II (Theory)",
     "nameAr": "تمريض البالغين II (نظري)",
     "emoji": "🛏️",
-    "color": "#3b82f6",
+    "color": "#155e75",
     "department": "adult",
     "lectures": [
       {
@@ -84,7 +84,7 @@
     "name": "Pathology",
     "nameAr": "علم الباثولوجي",
     "emoji": "🔬",
-    "color": "#ef4444",
+    "color": "#be123c",
     "department": "adult",
     "lectures": [
       {
@@ -114,7 +114,7 @@
     "name": "Applied Nutrition",
     "nameAr": "التغذية التطبيقية",
     "emoji": "🍎",
-    "color": "#10b981",
+    "color": "#047857",
     "department": "adult",
     "lectures": [
       {
@@ -164,7 +164,7 @@
     "name": "Microbiology",
     "nameAr": "الميكروبيولوجي",
     "emoji": "🦠",
-    "color": "#8b5cf6",
+    "color": "#0f766e",
     "department": "adult",
     "lectures": [
       {
@@ -179,7 +179,7 @@
     "name": "Adult Nursing II (Practical)",
     "nameAr": "تمريض البالغين II (عملي)",
     "emoji": "🩺",
-    "color": "#0ea5e9",
+    "color": "#115e59",
     "department": "adult",
     "lectures": [
       {
@@ -204,7 +204,7 @@
     "name": "Emergency Nursing (Theory)",
     "nameAr": "تمريض الطوارئ نظري",
     "emoji": "🚑",
-    "color": "#ef4444",
+    "color": "#9a3412",
     "department": "emergency",
     "lectures": [
       {
@@ -284,7 +284,7 @@
     "name": "Critical Care 1 (Theory)",
     "nameAr": "تمريض العناية الحرجة (1) ن",
     "emoji": "🫀",
-    "color": "#f43f5e",
+    "color": "#be123c",
     "department": "emergency",
     "lectures": [
       {
@@ -364,7 +364,7 @@
     "name": "Emergency Medicine",
     "nameAr": "طب الطوارئ",
     "emoji": "⚕️",
-    "color": "#10b981",
+    "color": "#166534",
     "department": "emergency",
     "lectures": [
       {
@@ -384,7 +384,7 @@
     "name": "Critical Medicine",
     "nameAr": "الطب الحرج",
     "emoji": "🩺",
-    "color": "#3b82f6",
+    "color": "#155e75",
     "department": "emergency",
     "lectures": [
       {
@@ -409,7 +409,7 @@
     "name": "Emergency Nursing (Practical)",
     "nameAr": "تمريض الطوارئ عملي",
     "emoji": "🏥",
-    "color": "#f59e0b",
+    "color": "#92400e",
     "department": "emergency",
     "lectures": [
       {
@@ -484,7 +484,7 @@
     "name": "Critical Care 1 (Practical)",
     "nameAr": "تمريض العناية الحرجة (1) ع",
     "emoji": "💉",
-    "color": "#8b5cf6",
+    "color": "#0f766e",
     "department": "emergency",
     "lectures": [
       {
@@ -544,7 +544,7 @@
     "name": "Emergency First Aid",
     "nameAr": "اسعاف الطوارئ",
     "emoji": "🩹",
-    "color": "#ec4899",
+    "color": "#854d0e",
     "department": "emergency",
     "lectures": [
       {
@@ -609,7 +609,7 @@
     "name": "Health Education in Nursing",
     "nameAr": "التثقيف الصحي في التمريض",
     "emoji": "🗣️",
-    "color": "#10b981",
+    "color": "#047857",
     "department": "common_t1",
     "lectures": [
       {
@@ -684,7 +684,7 @@
     "name": "Professional Ethics and Legislation",
     "nameAr": "أخلاقيات المهنة والتشريعات",
     "emoji": "⚖️",
-    "color": "#8b5cf6",
+    "color": "#0f766e",
     "department": "common_t1",
     "lectures": [
       {
@@ -744,7 +744,7 @@
     "name": "Teaching Skills and Strategies in Nursing",
     "nameAr": "مهارات واستراتيجيات التدريس في التمريض",
     "emoji": "🏫",
-    "color": "#f59e0b",
+    "color": "#92400e",
     "department": "common_t1",
     "lectures": [
       {
@@ -759,7 +759,7 @@
     "name": "English Language 3",
     "nameAr": "لغة إنجليزية (3)",
     "emoji": "🇬🇧",
-    "color": "#3b82f6",
+    "color": "#155e75",
     "department": "common_t1",
     "lectures": [
       {
@@ -779,7 +779,7 @@
     "name": "Quality & Safety",
     "nameAr": "أساسيات الجودة والامان في الرعاية الصحية",
     "emoji": "🛡️",
-    "color": "#f59e0b",
+    "color": "#92400e",
     "department": "common_t2",
     "lectures": [
       {
@@ -834,7 +834,7 @@
     "name": "IT in Nursing (Theory)",
     "nameAr": "تكنولوجيا المعلومات في التمريض نظري",
     "emoji": "💻",
-    "color": "#6366f1",
+    "color": "#115e59",
     "department": "common_t2",
     "lectures": [
       {
@@ -894,7 +894,7 @@
     "name": "IT in Nursing (Practical)",
     "nameAr": "تكنولوجيا المعلومات في التمريض عملي",
     "emoji": "⌨️",
-    "color": "#ec4899",
+    "color": "#854d0e",
     "department": "common_t2",
     "lectures": [
       {
@@ -909,7 +909,7 @@
     "name": "English Language 4",
     "nameAr": "اللغة الانجليزية (4)",
     "emoji": "🇬🇧",
-    "color": "#14b8a6",
+    "color": "#3f6212",
     "department": "common_t2",
     "lectures": [
       {
