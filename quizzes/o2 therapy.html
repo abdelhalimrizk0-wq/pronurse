@@ -402,7 +402,7 @@
             feedbackEl.classList.remove('hidden-content');
             feedbackEl.classList.add('block');
             
-            // Find the index of the correct answer within the *shuffled* array to highlight it green
+            // Find the index of the correct answer within the shuffled array to highlight it green
             const correctShuffledIndex = question.shuffledOptions.findIndex(opt => opt.isCorrect);
             const isUserCorrect = (selectedShuffledIndex === correctShuffledIndex);
 
