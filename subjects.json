@@ -18,7 +18,7 @@
         "questions": 40
       },
       {
-        "name": "Renal faliure part 1",
+        "name": "Renal failure part 1",
         "file": "quizzes/Renal faliure part 1.html",
         "questions": 40
       },
@@ -33,7 +33,7 @@
         "questions": 40
       },
       {
-        "name": "Lumber Disc Herniation",
+        "name": "Lumbar Disc Herniation",
         "file": "quizzes/Lumber Disc Herniation.html",
         "questions": 40
       },
@@ -215,7 +215,7 @@
       {
         "name": "triage quiz",
         "file": "quizzes/triage quiz.html",
-        "questions": 139
+        "questions": 40
       },
       {
         "name": "Diabetic emergency quiz",
@@ -498,12 +498,12 @@
         "questions": 40
       },
       {
-        "name": "cvc Drawing ",
+        "name": "cvc Drawing",
         "file": "quizzes/cvc Drawing .html",
         "questions": 20
       },
       {
-        "name": "cvc Dressing ",
+        "name": "cvc Dressing",
         "file": "quizzes/cvc Dressing .html",
         "questions": 20
       },
@@ -523,7 +523,7 @@
         "questions": 20
       },
       {
-        "name": "cvp measure ",
+        "name": "cvp measure",
         "file": "quizzes/cvp measure .html",
         "questions": 20
       },
@@ -763,7 +763,7 @@
     "department": "common_t1",
     "lectures": [
       {
-        "name": "كويز انجليزي ",
+        "name": "كويز انجليزي",
         "file": "quizzes/كويز انجليزي .html",
         "questions": 40
       },
